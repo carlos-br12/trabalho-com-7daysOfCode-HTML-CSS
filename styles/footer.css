@@ -1,0 +1,82 @@
+.lista__footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.lista__item__footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.descrição__footer {
+    font-size: 14px;
+    color: var(--cor-de-fonte-terciaria);
+    font-weight: 600;
+}
+
+.titulo__footer {
+    display: flex;
+    flex-wrap: wrap;
+    width: 65%;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.nome-do-avatar__footer {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.descrição-de-perfil {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--cor-secundaria-da-fonte);
+}
+
+.subtitulo__footer {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.lista-2__footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.descrição__footer-2 {
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--cor-secundaria-da-fonte);
+}
+
+.botão__footer {
+    height: 24px;
+    margin: 6px;
+    width: 50%;
+    margin-right: 3em;
+}
+
+.botões__footer {
+    width: 45%;
+    margin-left: 5em;
+}
+
+.teste-2 {
+    justify-content: center;
+    align-items: center;
+}
+
+.final-footer {
+    font-weight: 400;
+    color: var(--cor-secundaria-da-fonte);
+}
+
+footer {
+    margin-top: 5em;
+}

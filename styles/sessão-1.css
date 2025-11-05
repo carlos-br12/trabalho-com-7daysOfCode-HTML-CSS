@@ -1,0 +1,45 @@
+.container__section-1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-1__titulo {
+    font-size: 36px;
+    font-family: var(--fonte-principal);
+    font-weight: 600;
+}
+
+.descrição__section-1 {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.lista__section-1 {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.section-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 3em;
+}
+
+.lista__item_section-1 {
+    display: flex;
+    flex-direction: column;
+    margin-left: 2em;
+}
+
+.descrição__item_section-1 {
+    font-weight: 500;
+    color: var(--cor-secundaria-da-fonte);
+}
+
+.imagem-section-1 {
+    margin-top: 3em;
+}

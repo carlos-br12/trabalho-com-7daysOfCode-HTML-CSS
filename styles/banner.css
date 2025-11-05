@@ -1,0 +1,51 @@
+.texto__terciario {
+    color: var(--cor-de-fonte-terciaria);
+    font-weight: 600;
+    font-size: 28px;
+}
+
+.banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: var(--fonte-principal);
+}
+
+.banner__titulo {
+    font-size: 48px;
+}
+
+.descrição__banner {
+    display: flex;
+    flex-wrap: wrap;
+    width: 60%;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.lista__item-motivo {
+    font-size: 18px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.lista__item-motivo-2 {
+    display: flex;
+    flex-wrap: wrap;
+    color: var(--cor-secundaria-da-fonte);
+}
+
+.lista__review {
+    list-style: none;
+}
+
+.lista__banner {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    margin-top: 2em;
+}
+
+.teste {
+    width: 20%;
+}
